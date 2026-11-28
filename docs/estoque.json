@@ -1,6 +1,6 @@
 {
- "atualizado": "28/11/2026 17:12",
- "total": 134,
+ "atualizado": "28/11/2026 18:05",
+ "total": 133,
  "carros": [
   {
    "loja": "carmax",
@@ -3280,55 +3280,6 @@
    "marca": "VOLKSWAGEN",
    "modelo": "NIVUS 1.0 200 TSI Highline",
    "desde": "2026-01-01"
-  },
-  {
-   "loja": "carmax",
-   "id": "2297355",
-   "link": "https://carmax.com.br/veiculo/2297355-volkswagen-nivus-10-200-tsi-highline",
-   "nome": "VOLKSWAGEN NIVUS 1.0 200 TSI Highline",
-   "ano": "2025/2026",
-   "km": 18079,
-   "cor": "Azul",
-   "combustivel": "Flex",
-   "preco": 132790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_01.jpg?u=20260703102132",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_01.jpg?u=20260703102132",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_03.jpg?u=20260703102136",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_02.jpg?u=20260703102134",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_04.jpg?u=20260703102138",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_05.jpg?u=20260703102140",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_06.jpg?u=20260703102142",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_07.jpg?u=20260703102144",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_08.jpg?u=20260703102146",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_09.jpg?u=20260703102148",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_10.jpg?u=20260703102149",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_11.jpg?u=20260703102151",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_12.jpg?u=20260703102153",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_13.jpg?u=20260703102155",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_14.jpg?u=20260703102157",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_15.jpg?u=20260703102159",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_16.jpg?u=20260703102201",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_17.jpg?u=20260703102202",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GCL-4F91_18.jpg?u=20260703102204"
-   ],
-   "marca_modelo": "VOLKSWAGEN NIVUS",
-   "cambio": "Automático",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado digital",
-    "Bancos de couro",
-    "Computador de bordo",
-    "Direção elétrica",
-    "Freios ABS",
-    "Rodas de liga leve",
-    "Start / Stop Engine",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "VOLKSWAGEN",
-   "modelo": "NIVUS 1.0 200 TSI Highline",
-   "desde": "2026-11-28"
   },
   {
    "loja": "carmax",
