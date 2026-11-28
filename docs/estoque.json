@@ -1,6 +1,6 @@
 {
- "atualizado": "28/11/2026 09:04",
- "total": 134,
+ "atualizado": "28/11/2026 10:24",
+ "total": 133,
  "carros": [
   {
    "loja": "carmax",
@@ -525,36 +525,6 @@
   },
   {
    "loja": "carmax",
-   "id": "2335846",
-   "link": "https://carmax.com.br/veiculo/2335846-chevrolet-onix-10",
-   "nome": "CHEVROLET ONIX 1.0",
-   "ano": "2023/2024",
-   "km": 73450,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 68790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_03.jpg?u=20261118115307",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261118115304"
-   ],
-   "marca_modelo": "CHEVROLET ONIX",
-   "cambio": "Manual",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Computador de bordo",
-    "Freios ABS",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "CHEVROLET",
-   "modelo": "ONIX 1.0",
-   "desde": "2026-01-01"
-  },
-  {
-   "loja": "carmax",
    "id": "2335849",
    "link": "https://carmax.com.br/veiculo/2335849-chevrolet-onix-10",
    "nome": "CHEVROLET ONIX 1.0",
@@ -576,6 +546,36 @@
     "Ar condicionado",
     "Computador de bordo",
     "Direção elétrica",
+    "Freios ABS",
+    "Travas elétricas",
+    "Vidros elétricos"
+   ],
+   "marca": "CHEVROLET",
+   "modelo": "ONIX 1.0",
+   "desde": "2026-01-01"
+  },
+  {
+   "loja": "carmax",
+   "id": "2335846",
+   "link": "https://carmax.com.br/veiculo/2335846-chevrolet-onix-10",
+   "nome": "CHEVROLET ONIX 1.0",
+   "ano": "2023/2024",
+   "km": 73450,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 68790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_03.jpg?u=20261118115307",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261118115304"
+   ],
+   "marca_modelo": "CHEVROLET ONIX",
+   "cambio": "Manual",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
     "Freios ABS",
     "Travas elétricas",
     "Vidros elétricos"
@@ -3089,51 +3089,6 @@
    "marca": "VOLKSWAGEN",
    "modelo": "T-CROSS 1.0 200 TSI Sense",
    "desde": "2026-11-27"
-  },
-  {
-   "loja": "carmax",
-   "id": "2129601",
-   "link": "https://carmax.com.br/veiculo/2129601-volkswagen-nivus-10-200-tsi-comfortline",
-   "nome": "VOLKSWAGEN NIVUS 1.0 200 TSI Comfortline",
-   "ano": "2022/2023",
-   "km": 65000,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 101790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_02.jpg?u=20250203151832",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_02.jpg?u=20250203151832",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_01.jpg?u=20250203151829",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_05.jpg?u=20250203151838",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_10.jpg?u=20250203151847",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_09.jpg?u=20250203151845",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_07.jpg?u=20250203151841",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_06.jpg?u=20250203151840",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_03.jpg?u=20250203151834",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_08.jpg?u=20250203151843",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_04.jpg?u=20250203151836",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_11.jpg?u=20250203151849",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_14.jpg?u=20250203151857",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_12.jpg?u=20250203151851",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_15.jpg?u=20250203151900",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_16.jpg?u=20250203151902",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_17.jpg?u=20250203151904",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_19.jpg?u=20250203151908"
-   ],
-   "marca_modelo": "VOLKSWAGEN NIVUS",
-   "cambio": "Automático",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Bancos de couro",
-    "Direção elétrica",
-    "Freios ABS",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "VOLKSWAGEN",
-   "modelo": "NIVUS 1.0 200 TSI Comfortline",
-   "desde": "2026-11-28"
   },
   {
    "loja": "carmax",
