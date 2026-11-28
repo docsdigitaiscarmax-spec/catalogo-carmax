@@ -269,14 +269,15 @@ $('#bGerar').onclick = async () => {
   const ac = new (window.AudioContext || window.webkitAudioContext)(); const dest = ac.createMediaStreamDestination(); const fontes = [];
   if (VOZ) { const src = ac.createBufferSource(); src.buffer = VOZ; src.connect(dest); fontes.push([src, 0.4]); }
   if (MUS) { const src = ac.createBufferSource(); src.buffer = MUS; src.loop = true; const gn = ac.createGain(); gn.gain.value = VOZ ? 0.16 : 0.6; gn.gain.setValueAtTime(gn.gain.value, ac.currentTime + T - 1.2); gn.gain.linearRampToValueAtTime(0, ac.currentTime + T); src.connect(gn).connect(dest); fontes.push([src, 0]); }
-  const vs = cv.captureStream(0), vt = vs.getVideoTracks()[0], stream = new MediaStream([...vs.getVideoTracks(), ...dest.stream.getAudioTracks()]);
-  const tipo = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm'].find(x => window.MediaRecorder && MediaRecorder.isTypeSupported(x));
+  const temAudio = !!(VOZ || MUS), vs = cv.captureStream(0), vt = vs.getVideoTracks()[0], stream = new MediaStream([...vs.getVideoTracks(), ...(temAudio ? dest.stream.getAudioTracks() : [])]);
+  const tipo = [temAudio ? 'video/mp4;codecs=avc1.42E01E,mp4a.40.2' : 'video/mp4;codecs=avc1.42E01E', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm'].find(x => window.MediaRecorder && MediaRecorder.isTypeSupported(x));
   if (!tipo) { toast('Este navegador não grava vídeo. Use o Chrome.'); return; }
   const rec = new MediaRecorder(stream, { mimeType: tipo, videoBitsPerSecond: 6_000_000 }), partes = [];
   rec.ondataavailable = e => e.data.size && partes.push(e.data); const pronto = new Promise(r => rec.onstop = r);
   $('#bGerar').disabled = true; $('#bBaixar').style.display = 'none'; $('#st').textContent = 'Gravando… deixe esta tela aberta.';
   if (!$('#tela canvas')) $('#tela').replaceChildren(cv);
-  try { await Promise.race([ac.resume(), sleep(400)]); } catch (e) {}
+  try { await Promise.race([ac.resume(), sleep(temAudio ? 1500 : 300)]); } catch (e) {}
+  if (temAudio && ac.state !== 'running') { toast('O navegador bloqueou o áudio. Toque em Gerar de novo.'); $('#bGerar').disabled = false; ac.close(); vs.getTracks().forEach(x => x.stop()); return; }
   quadro(0, T, per); if (vt.requestFrame) vt.requestFrame(); rec.start(250);
   const t0 = ac.currentTime + 0.05, p0 = performance.now() + 50; fontes.forEach(([x, d]) => x.start(t0 + d));
   const relogio = () => ac.state === 'running' && ac.currentTime > 0 ? ac.currentTime - t0 : (performance.now() - p0) / 1000;
