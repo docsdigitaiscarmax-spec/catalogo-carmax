@@ -57,13 +57,47 @@ html,body{height:100%;background:var(--ink);color:#fff;overflow:hidden;cursor:no
 .capa button:focus{outline:.6vh solid #fff;outline-offset:.6vh}
 .capa.fora{display:none}
 .aviso{position:fixed;right:2vw;top:2vh;z-index:5;font:600 1.8vh Barlow,sans-serif;background:rgba(0,0,0,.6);padding:.8vh 1vw;border-radius:1vh;display:none}
+/* ---------- tema de Natal (15/11 a 06/01, ou ?natal=1 / ?natal=0) ---------- */
+#neve{position:fixed;inset:0;z-index:4;pointer-events:none;display:none}
+.natal #neve{display:block}
+.luzes{display:none}
+.natal .luzes{display:flex;justify-content:space-between;position:absolute;left:0;right:0;top:0;height:3.2vh;padding:0 1vw;z-index:3}
+.natal .luzes:before{content:"";position:absolute;left:0;right:0;top:.9vh;height:.25vh;background:#2b3a2e}
+.luzes i{position:relative;width:1.1vh;height:1.7vh;margin-top:1vh;border-radius:50% 50% 45% 45%;animation:pisca 1.6s infinite alternate}
+.luzes i:before{content:"";position:absolute;left:25%;top:-.5vh;width:50%;height:.6vh;background:#555;border-radius:.2vh}
+.luzes i:nth-child(4n+1){background:#ff3b3b;color:#ff3b3b}.luzes i:nth-child(4n+2){background:#ffd23f;color:#ffd23f;animation-delay:.4s}
+.luzes i:nth-child(4n+3){background:#3be37a;color:#3be37a;animation-delay:.8s}.luzes i:nth-child(4n){background:#4fb8ff;color:#4fb8ff;animation-delay:1.2s}
+@keyframes pisca{from{opacity:.35;box-shadow:none}to{opacity:1;box-shadow:0 0 1.2vh .3vh currentColor}}
+.natal .info{position:relative;background:radial-gradient(ellipse at 80% 0%,#1d5a3c 0%,#0f3624 55%,#0a2619 100%);padding-top:6vh}
+.natal .info:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:3vh 3vh}
+.natal .info>*{position:relative;z-index:1}
+.natal .marca{color:#ffd36b}
+.natal .preco b{color:#ffd36b;text-shadow:0 .4vh 2vh rgba(255,211,107,.25)}
+.natal .ficha div{border-top-color:rgba(255,255,255,.16)}
+.natal .contato{background:#fffaf0;box-shadow:0 0 0 .5vh #c8102e,0 0 0 .9vh #fffaf0}
+.natal .contato em{color:#0f5a36}
+.natal .logo small{opacity:.85;color:#ffd36b}
+.natal .rod{background:repeating-linear-gradient(-45deg,#c8102e 0 4vh,#b00d27 4vh 8vh)}
+.natal .selo{background:#c8102e}
+.natal .fita{display:block}
+.fita{display:none;position:absolute;top:2.4vh;right:-4.2vw;z-index:2;transform:rotate(35deg);background:#c8102e;color:#fff;font:800 2.2vh "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:.8vh 6vw;box-shadow:0 .5vh 1.5vh rgba(0,0,0,.4);border-top:.35vh solid #ffd36b;border-bottom:.35vh solid #ffd36b}
+.pal{position:relative;display:inline-block}
+.natal .logo small{margin-top:.9em}
+.bolas{position:absolute;left:0;right:0;top:86%;height:1em;pointer-events:none}
+.bolas i{position:absolute;top:0;width:.06em;background:linear-gradient(#ffd36b,#c9a23e);transform-origin:top center;animation:balanca 3s ease-in-out infinite alternate}
+.bolas i:before{content:"";position:absolute;left:50%;bottom:-.06em;width:.14em;height:.1em;margin-left:-.07em;background:#d4af37;border-radius:.03em}
+.bolas i:after{content:"";position:absolute;left:50%;top:100%;width:.36em;height:.36em;margin:.03em 0 0 -.18em;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 6%,var(--c) 22%,var(--e) 100%);box-shadow:0 .05em .12em rgba(0,0,0,.45)}
+@keyframes balanca{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.natal .capa{background:radial-gradient(ellipse at center,#1d5a3c,#08200f)}
+.natal .capa button{background:#c8102e;box-shadow:0 0 0 .4vh #ffd36b}
 @media (max-aspect-ratio:1/1){.tv{grid-template-columns:1fr;grid-template-rows:48vh 1fr 6vh}.rod{grid-column:1}.palco:after{background:linear-gradient(180deg,transparent 70%,rgba(14,15,19,.85))}}
 </style>
 </head>
 <body>
 <div class="tv">
-  <div class="palco" id="palco"><div class="foto" id="f0"></div><div class="foto" id="f1"></div><div class="selos" id="selos"></div><div class="pontos" id="pontos"></div></div>
+  <div class="palco" id="palco"><div class="foto" id="f0"></div><div class="foto" id="f1"></div><div class="selos" id="selos"></div><div class="fita">🎄 Feliz Natal</div><div class="pontos" id="pontos"></div></div>
   <div class="info">
+    <div class="luzes" id="luzes"></div>
     <div class="logo">CAR<b>MAX</b><small>Santos · Seminovos</small></div>
     <div class="dados" id="dados">
       <div class="marca" id="marca"></div>
@@ -75,10 +109,11 @@ html,body{height:100%;background:var(--ink);color:#fff;overflow:hidden;cursor:no
     </div>
     <div class="contato"><div class="qr" id="qr"></div><div><b>Aponte a câmera</b><span>Veja todas as fotos e detalhes deste carro</span><em>Carmax Santos</em></div></div>
   </div>
-  <div class="rod"><div class="barra" id="barra"></div><span>Financiamos · Aceitamos seu carro na troca</span><span class="cont" id="cont"></span></div>
+  <div class="rod"><div class="barra" id="barra"></div><span id="rodTxt">Financiamos · Aceitamos seu carro na troca</span><span class="cont" id="cont"></span></div>
 </div>
 <div class="capa" id="capa"><div class="logo">CAR<b>MAX</b><small>Estoque na TV</small></div><p id="capaMsg">Carregando o estoque…</p><button id="bIni">Iniciar em tela cheia</button><p style="font-size:2vh;opacity:.5">Começa sozinho em 10 segundos</p></div>
 <div class="aviso" id="aviso"></div>
+<canvas id="neve"></canvas>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
@@ -94,6 +129,39 @@ html,body{height:100%;background:var(--ink);color:#fff;overflow:hidden;cursor:no
   var brl = function (v) { return 'R$ ' + Math.round(v).toLocaleString('pt-BR'); };
   var km = function (v) { return (+v || 0).toLocaleString('pt-BR') + ' km'; };
   var img = function (u, host) { return 'https://' + (host || 'wsrv.nl') + '/?url=' + encodeURIComponent(u.replace(/^https?:\/\//, '')) + '&w=1600&h=1000&fit=cover&output=jpg&q=80'; };
+
+  // ---------- Natal ----------
+  var hoje = new Date(), md = (hoje.getMonth() + 1) * 100 + hoje.getDate();
+  var natal = q.get('natal') ? q.get('natal') === '1' : (md >= 1115 || md <= 106);
+  if (natal) {
+    document.body.classList.add('natal');
+    var bolas = [[6, .18, '#ff3b3b', '#8f0b1a'], [24, .42, '#ffd36b', '#a8761a'], [43, .26, '#3be37a', '#0f6a33'], [61, .5, '#e9eef5', '#7d8796'], [79, .22, '#ff3b3b', '#8f0b1a'], [94, .38, '#4fb8ff', '#16508a']];
+    Array.prototype.forEach.call(document.querySelectorAll('.logo'), function (lg) {
+      var sm = lg.querySelector('small'), pal = document.createElement('span'); pal.className = 'pal';
+      while (lg.firstChild && lg.firstChild !== sm) pal.appendChild(lg.firstChild);
+      pal.insertAdjacentHTML('beforeend', '<span class="bolas">' + bolas.map(function (b, i) { return '<i style="left:' + b[0] + '%;height:' + b[1] + 'em;--c:' + b[2] + ';--e:' + b[3] + ';animation-delay:-' + (i * .7) + 's"></i>'; }).join('') + '</span>');
+      lg.insertBefore(pal, sm);
+    });
+    $('luzes').innerHTML = new Array(19).join('<i></i>');
+    document.querySelector('.info .logo small').textContent = 'Santos · Feliz Natal';
+    document.querySelector('.capa .logo small').textContent = 'Estoque na TV · Edição de Natal';
+    $('rodTxt').textContent = '🎄 Natal Carmax · Financiamos · Aceitamos seu carro na troca';
+    var cv = $('neve'), cx = cv.getContext('2d'), flocos = [], W = 0, H = 0;
+    var tam = function () { W = cv.width = innerWidth; H = cv.height = innerHeight; };
+    tam(); addEventListener('resize', tam);
+    for (var k = 0; k < 110; k++) flocos.push({ x: Math.random(), y: Math.random(), r: .6 + Math.random() * 2.2, v: .15 + Math.random() * .45, o: Math.random() * 6.28 });
+    var ult = 0;
+    var cair = function (t) {
+      requestAnimationFrame(cair);
+      if (t - ult < 33) return; ult = t;              // ~30 fps, leve para a TV
+      cx.clearRect(0, 0, W, H); cx.fillStyle = 'rgba(255,255,255,.85)'; cx.beginPath();
+      for (var i = 0; i < flocos.length; i++) { var f = flocos[i];
+        f.y += f.v * f.r / H * 3; f.o += .02; if (f.y > 1.02) { f.y = -.02; f.x = Math.random(); }
+        var x = f.x * W + Math.sin(f.o) * 12, y = f.y * H; cx.moveTo(x + f.r, y); cx.arc(x, y, f.r * (H / 900), 0, 6.283); }
+      cx.fill();
+    };
+    requestAnimationFrame(cair);
+  }
   var carros = [], fila = [], atual = null, fotoIdx = 0, camada = 0, timer = null, qr = null;
 
   function embaralhar(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
