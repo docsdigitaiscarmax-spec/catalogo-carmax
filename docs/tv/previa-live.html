@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Prévia da Live</title>
+<style>html,body{margin:0;height:100%;background:#222;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.box{width:1080px;height:1920px;transform-origin:center;flex:none}iframe{width:1080px;height:1920px;border:0;display:block}</style></head>
+<body><div class="box" id="b"><iframe src="./?live=1" title="Prévia vertical"></iframe></div>
+<script>function f(){var s=Math.min(innerWidth/1080,innerHeight/1920)*.98;document.getElementById('b').style.transform='scale('+s+')'}addEventListener('resize',f);f()</script></body></html>

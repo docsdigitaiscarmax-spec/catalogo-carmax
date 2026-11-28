@@ -90,6 +90,21 @@ html,body{height:100%;background:var(--ink);color:#fff;overflow:hidden;cursor:no
 @keyframes balanca{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
 .natal .capa{background:radial-gradient(ellipse at center,#1d5a3c,#08200f)}
 .natal .capa button{background:#c8102e;box-shadow:0 0 0 .4vh #ffd36b}
+/* ---------- modo Live do Instagram (vertical 1080x1920): ?live=1 ---------- */
+.vert .tv{grid-template-columns:1fr;grid-template-rows:46vh minmax(0,1fr) 5vh}
+.vert .rod{grid-column:1;font-size:1.7vh;padding:0 4vw}.vert .rod .cont{display:none}
+.vert .palco:after{background:linear-gradient(180deg,transparent 78%,rgba(14,15,19,.9))}
+.vert .info{padding:3vh 6vw 2.4vh}.vert.natal .info{padding-top:4.6vh}
+.vert .info .logo{font-size:4.2vh}
+.vert .nome{font-size:5.6vh;-webkit-line-clamp:2}
+.vert .ver{font-size:2.2vh;margin-bottom:1.8vh}
+.vert .ficha{grid-template-columns:repeat(4,1fr);gap:1vh 3vw;margin-bottom:2vh}.vert .ficha b{font-size:2.3vh}.vert .ficha small{font-size:1.3vh}
+.vert .chips span{font-size:1.5vh;padding:.5vh 2vw}.vert .chips{max-height:7vh;margin-bottom:1.8vh}
+.vert .preco b{font-size:7.6vh}
+.vert .qr{display:none}.vert .contato{padding:1.6vh 4vw;justify-content:center;text-align:center}
+.vert .contato b{font-size:2.9vh}.vert .contato span{font-size:1.8vh}.vert .contato em{font-size:2.8vh}
+.vert .fita{font-size:1.8vh;right:-14vw;top:2.6vh}
+.vert .selo{font-size:1.7vh}
 @media (max-aspect-ratio:1/1){.tv{grid-template-columns:1fr;grid-template-rows:48vh 1fr 6vh}.rod{grid-column:1}.palco:after{background:linear-gradient(180deg,transparent 70%,rgba(14,15,19,.85))}}
 </style>
 </head>
@@ -107,7 +122,7 @@ html,body{height:100%;background:var(--ink);color:#fff;overflow:hidden;cursor:no
       <div class="chips" id="chips"></div>
       <div class="preco"><small id="precoTit">Por apenas</small><b id="preco"></b></div>
     </div>
-    <div class="contato"><div class="qr" id="qr"></div><div><b>Aponte a câmera</b><span>Veja todas as fotos e detalhes deste carro</span><em>Carmax Santos</em></div></div>
+    <div class="contato"><div class="qr" id="qr"></div><div id="ctTxt"><b>Aponte a câmera</b><span>Veja todas as fotos e detalhes deste carro</span><em>Carmax Santos</em></div></div>
   </div>
   <div class="rod"><div class="barra" id="barra"></div><span id="rodTxt">Financiamos · Aceitamos seu carro na troca</span><span class="cont" id="cont"></span></div>
 </div>
@@ -130,6 +145,13 @@ html,body{height:100%;background:var(--ink);color:#fff;overflow:hidden;cursor:no
   var km = function (v) { return (+v || 0).toLocaleString('pt-BR') + ' km'; };
   var img = function (u, host) { return 'https://' + (host || 'wsrv.nl') + '/?url=' + encodeURIComponent(u.replace(/^https?:\/\//, '')) + '&w=1600&h=1000&fit=cover&output=jpg&q=80'; };
 
+  // ---------- modo Live (vertical) ----------
+  var LIVE = q.get('live') === '1' || q.get('vertical') === '1';
+  if (LIVE) {
+    document.body.classList.add('vert');
+    $('ctTxt').innerHTML = '<b>Gostou? Comente o nome do carro 👇</b><span>ou chame no direct que eu te passo tudo</span>' +
+      (q.get('contato') === '1' ? '<em>WhatsApp (13) 98839-6022</em>' : '<em>Carmax Santos</em>');
+  }
   // ---------- Natal ----------
   var hoje = new Date(), md = (hoje.getMonth() + 1) * 100 + hoje.getDate();
   var natal = q.get('natal') ? q.get('natal') === '1' : (md >= 1115 || md <= 106);
@@ -249,7 +271,7 @@ html,body{height:100%;background:var(--ink);color:#fff;overflow:hidden;cursor:no
     if (e.key === 'Enter' || e.key === 'f') { var el = document.documentElement, f = el.requestFullscreen || el.webkitRequestFullscreen; try { f && f.call(el); } catch (x) {} }
   });
   document.addEventListener('visibilitychange', function () { try { if (!document.hidden && navigator.wakeLock) navigator.wakeLock.request('screen').catch(function () {}); } catch (x) {} });
-  carregar().then(function () { $('bIni').focus(); setTimeout(function () { iniciar(false); }, 10000); });
+  carregar().then(function () { $('bIni').focus(); setTimeout(function () { iniciar(false); }, LIVE ? 300 : 10000); });
   setInterval(carregar, 20 * 60 * 1000);                 // atualiza o estoque a cada 20 min
   setTimeout(function () { location.reload(); }, 6 * 3600 * 1000); // recarrega a página a cada 6 h
 })();
