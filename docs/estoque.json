@@ -1,6 +1,6 @@
 {
- "atualizado": "29/11/2026 17:14",
- "total": 134,
+ "atualizado": "29/11/2026 18:10",
+ "total": 132,
  "carros": [
   {
    "loja": "carmax",
@@ -525,6 +525,36 @@
   },
   {
    "loja": "carmax",
+   "id": "2335846",
+   "link": "https://carmax.com.br/veiculo/2335846-chevrolet-onix-10",
+   "nome": "CHEVROLET ONIX 1.0",
+   "ano": "2023/2024",
+   "km": 73450,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 68790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_03.jpg?u=20261118115307",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261118115304"
+   ],
+   "marca_modelo": "CHEVROLET ONIX",
+   "cambio": "Manual",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
+    "Freios ABS",
+    "Travas elétricas",
+    "Vidros elétricos"
+   ],
+   "marca": "CHEVROLET",
+   "modelo": "ONIX 1.0",
+   "desde": "2026-01-01"
+  },
+  {
+   "loja": "carmax",
    "id": "2335849",
    "link": "https://carmax.com.br/veiculo/2335849-chevrolet-onix-10",
    "nome": "CHEVROLET ONIX 1.0",
@@ -546,36 +576,6 @@
     "Ar condicionado",
     "Computador de bordo",
     "Direção elétrica",
-    "Freios ABS",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "CHEVROLET",
-   "modelo": "ONIX 1.0",
-   "desde": "2026-01-01"
-  },
-  {
-   "loja": "carmax",
-   "id": "2335846",
-   "link": "https://carmax.com.br/veiculo/2335846-chevrolet-onix-10",
-   "nome": "CHEVROLET ONIX 1.0",
-   "ano": "2023/2024",
-   "km": 73450,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 68790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261118115306",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_03.jpg?u=20261118115307",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261118115304"
-   ],
-   "marca_modelo": "CHEVROLET ONIX",
-   "cambio": "Manual",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Computador de bordo",
     "Freios ABS",
     "Travas elétricas",
     "Vidros elétricos"
@@ -1060,17 +1060,17 @@
   },
   {
    "loja": "carmax",
-   "id": "2331386",
-   "link": "https://carmax.com.br/veiculo/2331386-geely-ex2-394-kw-max",
+   "id": "2334822",
+   "link": "https://carmax.com.br/veiculo/2334822-geely-ex2-394-kw-max",
    "nome": "GEELY EX2 39,4 KW MAX",
    "ano": "2026/2026",
    "km": 0,
-   "cor": "Verde",
+   "cor": "Cinza",
    "combustivel": "Elétrico",
    "preco": 151790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134",
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY04_01.jpg?u=20261113121016",
    "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134"
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY04_01.jpg?u=20261113121016"
    ],
    "marca_modelo": "GEELY EX2",
    "cambio": "Automático",
@@ -1078,6 +1078,7 @@
     "Air bag",
     "Ar condicionado",
     "Computador de bordo",
+    "Desembaçador traseiro",
     "Direção elétrica",
     "Freios ABS",
     "Travas elétricas",
@@ -1114,17 +1115,17 @@
   },
   {
    "loja": "carmax",
-   "id": "2334822",
-   "link": "https://carmax.com.br/veiculo/2334822-geely-ex2-394-kw-max",
+   "id": "2331386",
+   "link": "https://carmax.com.br/veiculo/2331386-geely-ex2-394-kw-max",
    "nome": "GEELY EX2 39,4 KW MAX",
    "ano": "2026/2026",
    "km": 0,
-   "cor": "Cinza",
+   "cor": "Verde",
    "combustivel": "Elétrico",
    "preco": 151790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY04_01.jpg?u=20261113121016",
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134",
    "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY04_01.jpg?u=20261113121016"
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134"
    ],
    "marca_modelo": "GEELY EX2",
    "cambio": "Automático",
@@ -1132,7 +1133,6 @@
     "Air bag",
     "Ar condicionado",
     "Computador de bordo",
-    "Desembaçador traseiro",
     "Direção elétrica",
     "Freios ABS",
     "Travas elétricas",
@@ -1239,27 +1239,6 @@
   },
   {
    "loja": "carmax",
-   "id": "2338339",
-   "link": "https://carmax.com.br/veiculo/2338339-honda-hr-v-15-di-i-vtec-exl",
-   "nome": "HONDA HR-V 1.5 DI I-vtec EXL",
-   "ano": "2023/2024",
-   "km": 32947,
-   "cor": "Azul",
-   "combustivel": "Flex",
-   "preco": 136790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/FQF-0A24_01.jpg?u=20261127191129",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/FQF-0A24_01.jpg?u=20261127191129"
-   ],
-   "marca_modelo": "HONDA HR-V",
-   "cambio": "CVT",
-   "opcionais": [],
-   "marca": "HONDA",
-   "modelo": "HR-V 1.5 DI I-vtec EXL",
-   "desde": "2026-11-28"
-  },
-  {
-   "loja": "carmax",
    "id": "2337461",
    "link": "https://carmax.com.br/veiculo/2337461-honda-hr-v-15-di-i-vtec-exl",
    "nome": "HONDA HR-V 1.5 DI I-vtec EXL",
@@ -1294,6 +1273,27 @@
     "Travas elétricas",
     "Vidros elétricos"
    ],
+   "marca": "HONDA",
+   "modelo": "HR-V 1.5 DI I-vtec EXL",
+   "desde": "2026-11-28"
+  },
+  {
+   "loja": "carmax",
+   "id": "2338339",
+   "link": "https://carmax.com.br/veiculo/2338339-honda-hr-v-15-di-i-vtec-exl",
+   "nome": "HONDA HR-V 1.5 DI I-vtec EXL",
+   "ano": "2023/2024",
+   "km": 32947,
+   "cor": "Azul",
+   "combustivel": "Flex",
+   "preco": 136790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/FQF-0A24_01.jpg?u=20261127191129",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/FQF-0A24_01.jpg?u=20261127191129"
+   ],
+   "marca_modelo": "HONDA HR-V",
+   "cambio": "CVT",
+   "opcionais": [],
    "marca": "HONDA",
    "modelo": "HR-V 1.5 DI I-vtec EXL",
    "desde": "2026-11-28"
@@ -2330,58 +2330,6 @@
   },
   {
    "loja": "carmax",
-   "id": "2051391",
-   "link": "https://carmax.com.br/veiculo/2051391-porsche-macan-20-16v",
-   "nome": "PORSCHE MACAN 2.0 16V",
-   "ano": "2019/2019",
-   "km": 55200,
-   "cor": "Cinza",
-   "combustivel": "Gasolina",
-   "preco": 311790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_04.jpg?u=20260620102833",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_04.jpg?u=20260620102833",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_03.jpg?u=20260620102831",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_05.jpg?u=20260620102834",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_07.jpg?u=20260620102838",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_01.jpg?u=20260620102826",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_12.jpg?u=20260620102846",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_09.jpg?u=20260620102841",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_02.jpg?u=20260620102829",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_08.jpg?u=20260620102840",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_06.jpg?u=20260620102836",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_10.jpg?u=20260620102843",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_11.jpg?u=20260620102844",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_14.jpg?u=20260620102851",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_15.jpg?u=20260620102852",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_13.jpg?u=20260620102849",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_18.jpg?u=20260620102858",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_17.jpg?u=20260620102856",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_16.jpg?u=20260620102854",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/BRY-0E11_19.jpg?u=20260620102900"
-   ],
-   "marca_modelo": "PORSCHE MACAN",
-   "cambio": "Automático",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Bancos de couro",
-    "Direção elétrica",
-    "Freios ABS",
-    "Rodas de liga leve",
-    "Start / Stop Engine",
-    "Teto solar",
-    "Travas elétricas",
-    "Vidros elétricos",
-    "Paddle Shift",
-    "Piloto automático"
-   ],
-   "marca": "PORSCHE",
-   "modelo": "MACAN 2.0 16V",
-   "desde": "2026-11-29"
-  },
-  {
-   "loja": "carmax",
    "id": "2316685",
    "link": "https://carmax.com.br/veiculo/2316685-porsche-718-20-16v-h4-boxster",
    "nome": "PORSCHE 718 2.0 16V H4 Boxster",
@@ -2607,51 +2555,6 @@
    ],
    "marca": "TOYOTA",
    "modelo": "YARIS 1.5 16V XS Connect",
-   "desde": "2026-11-28"
-  },
-  {
-   "loja": "carmax",
-   "id": "2252098",
-   "link": "https://carmax.com.br/veiculo/2252098-toyota-yaris-15-16v-xs",
-   "nome": "TOYOTA YARIS 1.5 16V XS",
-   "ano": "2024/2025",
-   "km": 40812,
-   "cor": "Azul",
-   "combustivel": "Flex",
-   "preco": 106790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_05.jpg?u=20260324123758",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_05.jpg?u=20260324123758",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_03.jpg?u=20260324123752",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_04.jpg?u=20260324123755",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_01.jpg?u=20260324123748",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_02.jpg?u=20260324123751",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_06.jpg?u=20260324123801",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_16.jpg?u=20260324123832",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_15.jpg?u=20260324123829",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_13.jpg?u=20260324123824",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_12.jpg?u=20260324123821",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_07.jpg?u=20260324123803",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_10.jpg?u=20260324123813",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_11.jpg?u=20260324123818",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_14.jpg?u=20260324123826",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_08.jpg?u=20260324123805",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_09.jpg?u=20260324123808",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_17.jpg?u=20260324123834",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SUY-5E45_18.jpg?u=20260324123838"
-   ],
-   "marca_modelo": "TOYOTA YARIS",
-   "cambio": "Automático",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Direção elétrica",
-    "Freios ABS",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "TOYOTA",
-   "modelo": "YARIS 1.5 16V XS",
    "desde": "2026-11-28"
   },
   {
