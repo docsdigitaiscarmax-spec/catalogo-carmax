@@ -1,5 +1,5 @@
 {
- "atualizado": "30/11/2026 04:59",
+ "atualizado": "30/11/2026 06:46",
  "total": 133,
  "carros": [
   {
@@ -1060,17 +1060,17 @@
   },
   {
    "loja": "carmax",
-   "id": "2331385",
-   "link": "https://carmax.com.br/veiculo/2331385-geely-ex2-394-kw-max",
+   "id": "2331386",
+   "link": "https://carmax.com.br/veiculo/2331386-geely-ex2-394-kw-max",
    "nome": "GEELY EX2 39,4 KW MAX",
    "ano": "2026/2026",
    "km": 0,
-   "cor": "Cinza",
+   "cor": "Verde",
    "combustivel": "Elétrico",
    "preco": 151790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY22_01.jpg?u=20261030132918",
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134",
    "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY22_01.jpg?u=20261030132918"
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134"
    ],
    "marca_modelo": "GEELY EX2",
    "cambio": "Automático",
@@ -1080,10 +1080,33 @@
     "Computador de bordo",
     "Direção elétrica",
     "Freios ABS",
-    "Retrovisores elétricos",
-    "Start / Stop Engine",
     "Travas elétricas",
     "Vidros elétricos"
+   ],
+   "marca": "GEELY",
+   "modelo": "EX2 39,4 KW MAX",
+   "desde": "2026-11-28"
+  },
+  {
+   "loja": "carmax",
+   "id": "2334825",
+   "link": "https://carmax.com.br/veiculo/2334825-geely-ex2-394-kw-max",
+   "nome": "GEELY EX2 39,4 KW MAX",
+   "ano": "2026/2026",
+   "km": 0,
+   "cor": "Verde",
+   "combustivel": "Elétrico",
+   "preco": 151790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY05_01.jpg?u=20261113121148",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY05_01.jpg?u=20261113121148"
+   ],
+   "marca_modelo": "GEELY EX2",
+   "cambio": "Automático",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo"
    ],
    "marca": "GEELY",
    "modelo": "EX2 39,4 KW MAX",
@@ -1121,42 +1144,17 @@
   },
   {
    "loja": "carmax",
-   "id": "2334825",
-   "link": "https://carmax.com.br/veiculo/2334825-geely-ex2-394-kw-max",
+   "id": "2331385",
+   "link": "https://carmax.com.br/veiculo/2331385-geely-ex2-394-kw-max",
    "nome": "GEELY EX2 39,4 KW MAX",
    "ano": "2026/2026",
    "km": 0,
-   "cor": "Verde",
+   "cor": "Cinza",
    "combustivel": "Elétrico",
    "preco": 151790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY05_01.jpg?u=20261113121148",
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY22_01.jpg?u=20261030132918",
    "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY05_01.jpg?u=20261113121148"
-   ],
-   "marca_modelo": "GEELY EX2",
-   "cambio": "Automático",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Computador de bordo"
-   ],
-   "marca": "GEELY",
-   "modelo": "EX2 39,4 KW MAX",
-   "desde": "2026-11-28"
-  },
-  {
-   "loja": "carmax",
-   "id": "2331386",
-   "link": "https://carmax.com.br/veiculo/2331386-geely-ex2-394-kw-max",
-   "nome": "GEELY EX2 39,4 KW MAX",
-   "ano": "2026/2026",
-   "km": 0,
-   "cor": "Verde",
-   "combustivel": "Elétrico",
-   "preco": 151790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY33_01.jpg?u=20261030133134"
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GELLY22_01.jpg?u=20261030132918"
    ],
    "marca_modelo": "GEELY EX2",
    "cambio": "Automático",
@@ -1166,6 +1164,8 @@
     "Computador de bordo",
     "Direção elétrica",
     "Freios ABS",
+    "Retrovisores elétricos",
+    "Start / Stop Engine",
     "Travas elétricas",
     "Vidros elétricos"
    ],
@@ -2702,6 +2702,52 @@
   },
   {
    "loja": "carmax",
+   "id": "2301185",
+   "link": "https://carmax.com.br/veiculo/2301185-toyota-yaris-15-16v-sedan-xls",
+   "nome": "TOYOTA YARIS 1.5 16V Sedan XLS",
+   "ano": "2024/2025",
+   "km": 40583,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 115790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_10.jpg?u=20260722123013",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_10.jpg?u=20260722123013",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_07.jpg?u=20260722123007",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_02.jpg?u=20260722122958",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_04.jpg?u=20260722123002",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_01.jpg?u=20260722122956",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_06.jpg?u=20260722123005",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_09.jpg?u=20260722123011",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_05.jpg?u=20260722123004",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_03.jpg?u=20260722123000",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_08.jpg?u=20260722123009",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_11.jpg?u=20260722123015",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_16.jpg?u=20260722123025",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_14.jpg?u=20260722123021",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_13.jpg?u=20260722123019",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_12.jpg?u=20260722123017",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_15.jpg?u=20260722123023",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_17.jpg?u=20260722123026",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/SVQ-6E09_18.jpg?u=20260722123028"
+   ],
+   "marca_modelo": "TOYOTA YARIS",
+   "cambio": "Automático",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
+    "Direção elétrica",
+    "Freios ABS",
+    "Travas elétricas",
+    "Vidros elétricos"
+   ],
+   "marca": "TOYOTA",
+   "modelo": "YARIS 1.5 16V Sedan XLS",
+   "desde": "2026-11-30"
+  },
+  {
+   "loja": "carmax",
    "id": "2286852",
    "link": "https://carmax.com.br/veiculo/2286852-toyota-corolla-20-vvt-ie-xei",
    "nome": "TOYOTA COROLLA 2.0 Vvt-ie XEI",
@@ -3043,51 +3089,6 @@
    "marca": "VOLKSWAGEN",
    "modelo": "T-CROSS 1.0 200 TSI Sense",
    "desde": "2026-11-28"
-  },
-  {
-   "loja": "carmax",
-   "id": "2129601",
-   "link": "https://carmax.com.br/veiculo/2129601-volkswagen-nivus-10-200-tsi-comfortline",
-   "nome": "VOLKSWAGEN NIVUS 1.0 200 TSI Comfortline",
-   "ano": "2022/2023",
-   "km": 65000,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 101790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_02.jpg?u=20250203151832",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_02.jpg?u=20250203151832",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_01.jpg?u=20250203151829",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_05.jpg?u=20250203151838",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_10.jpg?u=20250203151847",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_09.jpg?u=20250203151845",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_07.jpg?u=20250203151841",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_06.jpg?u=20250203151840",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_03.jpg?u=20250203151834",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_08.jpg?u=20250203151843",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_04.jpg?u=20250203151836",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_11.jpg?u=20250203151849",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_14.jpg?u=20250203151857",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_12.jpg?u=20250203151851",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_15.jpg?u=20250203151900",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_16.jpg?u=20250203151902",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_17.jpg?u=20250203151904",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/GBT-1G02_19.jpg?u=20250203151908"
-   ],
-   "marca_modelo": "VOLKSWAGEN NIVUS",
-   "cambio": "Automático",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Bancos de couro",
-    "Direção elétrica",
-    "Freios ABS",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "VOLKSWAGEN",
-   "modelo": "NIVUS 1.0 200 TSI Comfortline",
-   "desde": "2026-11-29"
   },
   {
    "loja": "carmax",
