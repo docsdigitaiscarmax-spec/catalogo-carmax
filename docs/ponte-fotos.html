@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Enviando fotos…</title>
+<style>body{font:16px system-ui,sans-serif;background:#111;color:#fff;display:grid;place-items:center;height:100vh;margin:0;text-align:center}</style></head>
+<body><div id="st">Preparando fotos do estoque…</div>
+<script>
+// Entrega as fotos públicas de um carro do estoque para a aba que abriu esta janela
+// (Facebook Marketplace, OLX, NaPista), que não conseguem baixar fotos de outros sites.
+(async () => {
+  const PERMITIDOS = ['https://www.facebook.com', 'https://web.facebook.com', 'https://www.olx.com.br', 'https://www2.olx.com.br', 'https://napista.com.br', 'https://www.napista.com.br'];
+  const q = new URLSearchParams(location.search), id = q.get('id'), n = Math.min(20, +(q.get('n') || 12)), alvo = q.get('origem') || 'https://www.facebook.com';
+  const st = t => document.getElementById('st').textContent = t;
+  if (!window.opener || !PERMITIDOS.includes(alvo)) { st('Abra esta página a partir do anúncio.'); return; }
+  try {
+    const est = await fetch('estoque.json?t=' + Date.now()).then(r => r.json());
+    const car = (est.carros || []).find(c => String(c.id) === String(id));
+    if (!car) { window.opener.postMessage({ tipo: 'carmax-fotos', id, erro: 'carro não encontrado' }, alvo); st('Carro não encontrado'); return; }
+    const arquivos = [];
+    for (const [i, u] of car.fotos.slice(0, n).entries()) {
+      st(`Baixando foto ${i + 1} de ${Math.min(n, car.fotos.length)}…`);
+      for (const h of ['wsrv.nl', 'images.weserv.nl']) {
+        try { const b = await fetch(`https://${h}/?url=` + encodeURIComponent(u.replace(/^https?:\/\//, '')) + '&w=1600&output=jpg&q=85'); if (b.ok) { const buf = await b.arrayBuffer(); if (buf.byteLength > 5000) { arquivos.push({ nome: `foto-${i + 1}.jpg`, buf }); break; } } } catch (e) {}
+      }
+    }
+    window.opener.postMessage({ tipo: 'carmax-fotos', id, arquivos }, alvo, arquivos.map(a => a.buf));
+    st(`${arquivos.length} fotos enviadas. Pode fechar.`); setTimeout(() => window.close(), 800);
+  } catch (e) { st('Erro: ' + e.message); }
+})();
+</script></body></html>
