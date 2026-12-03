@@ -1,5 +1,5 @@
 {
- "atualizado": "02/12/2026 22:14",
+ "atualizado": "03/12/2026 00:54",
  "total": 125,
  "carros": [
   {
@@ -4851,6 +4851,60 @@
   },
   {
    "loja": "outlet",
+   "id": "2319053",
+   "link": "https://www.outletcarmax.com.br/veiculo/2319053-volkswagen-saveiro-16-msi-robust-cs-16v",
+   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
+   "ano": "2024/2025",
+   "km": 48134,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 81790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736"
+   ],
+   "marca_modelo": "VOLKSWAGEN SAVEIRO",
+   "cambio": "Manual",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Freios ABS",
+    "Vidros elétricos"
+   ],
+   "marca": "VOLKSWAGEN",
+   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
+   "desde": "2026-01-01"
+  },
+  {
+   "loja": "outlet",
+   "id": "2319054",
+   "link": "https://www.outletcarmax.com.br/veiculo/2319054-volkswagen-saveiro-16-msi-robust-cs-16v",
+   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
+   "ano": "2024/2025",
+   "km": 40494,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 81790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124"
+   ],
+   "marca_modelo": "VOLKSWAGEN SAVEIRO",
+   "cambio": "Manual",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
+    "Direção hidráulica",
+    "Freios ABS",
+    "Vidros elétricos"
+   ],
+   "marca": "VOLKSWAGEN",
+   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
+   "desde": "2026-01-01"
+  },
+  {
+   "loja": "outlet",
    "id": "2306076",
    "link": "https://www.outletcarmax.com.br/veiculo/2306076-volkswagen-polo-10-mpi-track",
    "nome": "VOLKSWAGEN POLO 1.0 MPI Track",
@@ -4941,60 +4995,6 @@
    "desde": "2026-01-01",
    "preco_anterior": 82790,
    "baixou_em": "2026-12-01"
-  },
-  {
-   "loja": "outlet",
-   "id": "2319053",
-   "link": "https://www.outletcarmax.com.br/veiculo/2319053-volkswagen-saveiro-16-msi-robust-cs-16v",
-   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
-   "ano": "2024/2025",
-   "km": 48134,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 81790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736"
-   ],
-   "marca_modelo": "VOLKSWAGEN SAVEIRO",
-   "cambio": "Manual",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Freios ABS",
-    "Vidros elétricos"
-   ],
-   "marca": "VOLKSWAGEN",
-   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
-   "desde": "2026-01-01"
-  },
-  {
-   "loja": "outlet",
-   "id": "2319054",
-   "link": "https://www.outletcarmax.com.br/veiculo/2319054-volkswagen-saveiro-16-msi-robust-cs-16v",
-   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
-   "ano": "2024/2025",
-   "km": 40494,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 81790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124"
-   ],
-   "marca_modelo": "VOLKSWAGEN SAVEIRO",
-   "cambio": "Manual",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Computador de bordo",
-    "Direção hidráulica",
-    "Freios ABS",
-    "Vidros elétricos"
-   ],
-   "marca": "VOLKSWAGEN",
-   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
-   "desde": "2026-01-01"
   },
   {
    "loja": "outlet",
