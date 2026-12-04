@@ -1,5 +1,5 @@
 {
- "atualizado": "04/12/2026 11:36",
+ "atualizado": "04/12/2026 13:23",
  "total": 127,
  "carros": [
   {
@@ -518,51 +518,6 @@
   },
   {
    "loja": "carmax",
-   "id": "2335846",
-   "link": "https://carmax.com.br/veiculo/2335846-chevrolet-onix-10",
-   "nome": "CHEVROLET ONIX 1.0",
-   "ano": "2023/2024",
-   "km": 73450,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 68790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261201112101",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261201112101",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_07.jpg?u=20261201112111",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_03.jpg?u=20261201112105",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_05.jpg?u=20261201112108",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_09.jpg?u=20261201112114",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_06.jpg?u=20261201112109",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261201112103",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_04.jpg?u=20261201112107",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_08.jpg?u=20261201112112",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_10.jpg?u=20261201112115",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_11.jpg?u=20261201112116",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_12.jpg?u=20261201112118",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_13.jpg?u=20261201112119",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_14.jpg?u=20261201112120",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_17.jpg?u=20261201112126",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_16.jpg?u=20261201112124",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_15.jpg?u=20261201112122",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_18.jpg?u=20261201112128"
-   ],
-   "marca_modelo": "CHEVROLET ONIX",
-   "cambio": "Manual",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Computador de bordo",
-    "Freios ABS",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "CHEVROLET",
-   "modelo": "ONIX 1.0",
-   "desde": "2026-01-01"
-  },
-  {
-   "loja": "carmax",
    "id": "2335849",
    "link": "https://carmax.com.br/veiculo/2335849-chevrolet-onix-10",
    "nome": "CHEVROLET ONIX 1.0",
@@ -599,6 +554,51 @@
     "Ar condicionado",
     "Computador de bordo",
     "Direção elétrica",
+    "Freios ABS",
+    "Travas elétricas",
+    "Vidros elétricos"
+   ],
+   "marca": "CHEVROLET",
+   "modelo": "ONIX 1.0",
+   "desde": "2026-01-01"
+  },
+  {
+   "loja": "carmax",
+   "id": "2335846",
+   "link": "https://carmax.com.br/veiculo/2335846-chevrolet-onix-10",
+   "nome": "CHEVROLET ONIX 1.0",
+   "ano": "2023/2024",
+   "km": 73450,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 68790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261201112101",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_01.jpg?u=20261201112101",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_07.jpg?u=20261201112111",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_03.jpg?u=20261201112105",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_05.jpg?u=20261201112108",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_09.jpg?u=20261201112114",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_06.jpg?u=20261201112109",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_02.jpg?u=20261201112103",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_04.jpg?u=20261201112107",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_08.jpg?u=20261201112112",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_10.jpg?u=20261201112115",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_11.jpg?u=20261201112116",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_12.jpg?u=20261201112118",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_13.jpg?u=20261201112119",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_14.jpg?u=20261201112120",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_17.jpg?u=20261201112126",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_16.jpg?u=20261201112124",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_15.jpg?u=20261201112122",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/CUP-5B40_18.jpg?u=20261201112128"
+   ],
+   "marca_modelo": "CHEVROLET ONIX",
+   "cambio": "Manual",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
     "Freios ABS",
     "Travas elétricas",
     "Vidros elétricos"
@@ -5190,6 +5190,60 @@
   },
   {
    "loja": "outlet",
+   "id": "2319053",
+   "link": "https://www.outletcarmax.com.br/veiculo/2319053-volkswagen-saveiro-16-msi-robust-cs-16v",
+   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
+   "ano": "2024/2025",
+   "km": 48134,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 81790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736"
+   ],
+   "marca_modelo": "VOLKSWAGEN SAVEIRO",
+   "cambio": "Manual",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Freios ABS",
+    "Vidros elétricos"
+   ],
+   "marca": "VOLKSWAGEN",
+   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
+   "desde": "2026-01-01"
+  },
+  {
+   "loja": "outlet",
+   "id": "2319054",
+   "link": "https://www.outletcarmax.com.br/veiculo/2319054-volkswagen-saveiro-16-msi-robust-cs-16v",
+   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
+   "ano": "2024/2025",
+   "km": 40494,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 81790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124"
+   ],
+   "marca_modelo": "VOLKSWAGEN SAVEIRO",
+   "cambio": "Manual",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
+    "Direção hidráulica",
+    "Freios ABS",
+    "Vidros elétricos"
+   ],
+   "marca": "VOLKSWAGEN",
+   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
+   "desde": "2026-01-01"
+  },
+  {
+   "loja": "outlet",
    "id": "2306076",
    "link": "https://www.outletcarmax.com.br/veiculo/2306076-volkswagen-polo-10-mpi-track",
    "nome": "VOLKSWAGEN POLO 1.0 MPI Track",
@@ -5280,60 +5334,6 @@
    "desde": "2026-01-01",
    "preco_anterior": 82790,
    "baixou_em": "2026-12-01"
-  },
-  {
-   "loja": "outlet",
-   "id": "2319053",
-   "link": "https://www.outletcarmax.com.br/veiculo/2319053-volkswagen-saveiro-16-msi-robust-cs-16v",
-   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
-   "ano": "2024/2025",
-   "km": 48134,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 81790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/EZY-0I52_01.jpg?u=20261019130736"
-   ],
-   "marca_modelo": "VOLKSWAGEN SAVEIRO",
-   "cambio": "Manual",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Freios ABS",
-    "Vidros elétricos"
-   ],
-   "marca": "VOLKSWAGEN",
-   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
-   "desde": "2026-01-01"
-  },
-  {
-   "loja": "outlet",
-   "id": "2319054",
-   "link": "https://www.outletcarmax.com.br/veiculo/2319054-volkswagen-saveiro-16-msi-robust-cs-16v",
-   "nome": "VOLKSWAGEN SAVEIRO 1.6 MSI Robust CS 16V",
-   "ano": "2024/2025",
-   "km": 40494,
-   "cor": "Branco",
-   "combustivel": "Flex",
-   "preco": 81790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TCU-1H99_01.jpg?u=20260918122124"
-   ],
-   "marca_modelo": "VOLKSWAGEN SAVEIRO",
-   "cambio": "Manual",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Computador de bordo",
-    "Direção hidráulica",
-    "Freios ABS",
-    "Vidros elétricos"
-   ],
-   "marca": "VOLKSWAGEN",
-   "modelo": "SAVEIRO 1.6 MSI Robust CS 16V",
-   "desde": "2026-01-01"
   },
   {
    "loja": "outlet",
