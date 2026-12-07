@@ -1,5 +1,5 @@
 {
- "atualizado": "07/12/2026 10:45",
+ "atualizado": "07/12/2026 12:29",
  "total": 120,
  "carros": [
   {
@@ -1810,7 +1810,7 @@
    "km": 48752,
    "cor": "Prata",
    "combustivel": "Diesel",
-   "preco": 130790,
+   "preco": 133790,
    "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/STR-0H14_03.jpg?u=20261110165554",
    "fotos": [
     "https://dsae.s3.amazonaws.com/08362999000120/Fotos/STR-0H14_03.jpg?u=20261110165554",
@@ -1846,9 +1846,7 @@
    ],
    "marca": "JEEP",
    "modelo": "COMPASS 2.0 Td350 Turbo Longitude",
-   "desde": "2026-11-28",
-   "preco_anterior": 133790,
-   "baixou_em": "2026-12-01"
+   "desde": "2026-11-28"
   },
   {
    "loja": "carmax",
@@ -2233,52 +2231,6 @@
   },
   {
    "loja": "carmax",
-   "id": "2330958",
-   "link": "https://carmax.com.br/veiculo/2330958-nissan-kicks-play-16-16vstart-advance-plus",
-   "nome": "NISSAN KICKS PLAY 1.6 16vstart Advance Plus",
-   "ano": "2025/2025",
-   "km": 8793,
-   "cor": "Prata",
-   "combustivel": "Flex",
-   "preco": 121790,
-   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_02.jpg?u=20261110165324",
-   "fotos": [
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_02.jpg?u=20261110165324",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_01.jpg?u=20261110165321",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_06.jpg?u=20261110165329",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_03.jpg?u=20261110165325",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_04.jpg?u=20261110165326",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_05.jpg?u=20261110165327",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_07.jpg?u=20261110165330",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_11.jpg?u=20261110165335",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_09.jpg?u=20261110165332",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_08.jpg?u=20261110165331",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_10.jpg?u=20261110165333",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_16.jpg?u=20261110165345",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_13.jpg?u=20261110165339",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_14.jpg?u=20261110165341",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_15.jpg?u=20261110165343",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_12.jpg?u=20261110165337",
-    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/TKV-1B71_17.jpg?u=20261110165346"
-   ],
-   "marca_modelo": "NISSAN KICKS PLAY",
-   "cambio": "",
-   "opcionais": [
-    "Air bag",
-    "Ar condicionado",
-    "Computador de bordo",
-    "Direção elétrica",
-    "Freios ABS",
-    "Retrovisores elétricos",
-    "Travas elétricas",
-    "Vidros elétricos"
-   ],
-   "marca": "NISSAN",
-   "modelo": "KICKS PLAY 1.6 16vstart Advance Plus",
-   "desde": "2026-12-05"
-  },
-  {
-   "loja": "carmax",
    "id": "2312496",
    "link": "https://carmax.com.br/veiculo/2312496-nissan-sentra-20-16v-exclusive",
    "nome": "NISSAN SENTRA 2.0 16V Exclusive",
@@ -2396,6 +2348,48 @@
    "marca": "PEUGEOT",
    "modelo": "208 1.0 Turbo 200 Style",
    "desde": "2026-12-06"
+  },
+  {
+   "loja": "carmax",
+   "id": "2338342",
+   "link": "https://carmax.com.br/veiculo/2338342-peugeot-3008-16-16v-thp-griffe",
+   "nome": "PEUGEOT 3008 1.6 16V THP Griffe",
+   "ano": "2021/2022",
+   "km": 51600,
+   "cor": "Cinza",
+   "combustivel": "Gasolina",
+   "preco": 131790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_01.jpg?u=20261201151538",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_01.jpg?u=20261201151538",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_02.jpg?u=20261201151540",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_04.jpg?u=20261201151546",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_03.jpg?u=20261201151542",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_05.jpg?u=20261201151549",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_06.jpg?u=20261201151552",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_08.jpg?u=20261201151601",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_09.jpg?u=20261201151604",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_10.jpg?u=20261201151608",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_11.jpg?u=20261201151609",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_12.jpg?u=20261201151612",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_13.jpg?u=20261201151615",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_14.jpg?u=20261201151619",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RMJ-3J74_07.jpg?u=20261201151557"
+   ],
+   "marca_modelo": "PEUGEOT 3008",
+   "cambio": "Automático",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
+    "Direção elétrica",
+    "Freios ABS",
+    "Travas elétricas",
+    "Vidros elétricos"
+   ],
+   "marca": "PEUGEOT",
+   "modelo": "3008 1.6 16V THP Griffe",
+   "desde": "2026-12-07"
   },
   {
    "loja": "carmax",
