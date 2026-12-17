@@ -1,6 +1,6 @@
 {
- "atualizado": "17/12/2026 12:02",
- "total": 119,
+ "atualizado": "17/12/2026 12:57",
+ "total": 120,
  "carros": [
   {
    "loja": "carmax",
@@ -1880,6 +1880,53 @@
    "marca": "JEEP",
    "modelo": "RENEGADE 1.8 16V Sport",
    "desde": "2026-12-16"
+  },
+  {
+   "loja": "carmax",
+   "id": "2144022",
+   "link": "https://carmax.com.br/veiculo/2144022-jeep-renegade-13-t270-turbo-sport",
+   "nome": "JEEP RENEGADE 1.3 T270 Turbo Sport",
+   "ano": "2022/2022",
+   "km": 60000,
+   "cor": "Branco",
+   "combustivel": "Flex",
+   "preco": 94790,
+   "capa": "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_01.jpg?u=20250327111024",
+   "fotos": [
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_01.jpg?u=20250327111024",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_03.jpg?u=20250327111030",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_02.jpg?u=20250327111028",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_04.jpg?u=20250327111033",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_07.jpg?u=20250327111041",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_10.jpg?u=20250327111049",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_12.jpg?u=20250327111054",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_11.jpg?u=20250327111051",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_08.jpg?u=20250327111043",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_09.jpg?u=20250327111046",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_06.jpg?u=20250327111038",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_05.jpg?u=20250327111035",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_13.jpg?u=20250327111056",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_18.jpg?u=20250327111109",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_19.jpg?u=20250327111112",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_20.jpg?u=20250327111115",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_17.jpg?u=20250327111106",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_15.jpg?u=20250327111101",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_16.jpg?u=20250327111104",
+    "https://dsae.s3.amazonaws.com/08362999000120/Fotos/RPA-6J99_14.jpg?u=20250327111058"
+   ],
+   "marca_modelo": "JEEP RENEGADE",
+   "cambio": "Automático",
+   "opcionais": [
+    "Air bag",
+    "Ar condicionado",
+    "Computador de bordo",
+    "Limpador traseiro",
+    "Travas elétricas",
+    "Vidros elétricos"
+   ],
+   "marca": "JEEP",
+   "modelo": "RENEGADE 1.3 T270 Turbo Sport",
+   "desde": "2026-12-17"
   },
   {
    "loja": "carmax",
